@@ -13,7 +13,7 @@ En Streamlit Community Cloud, selecciona este repositorio, la rama main y app.py
 
 ## Datos
 
-El repositorio público no incluye los insumos originales. Carga el GeoPackage y el CSV desde la interfaz, o colócalos localmente en:
+El aplicativo carga automáticamente los insumos cuando están disponibles en estas rutas del repositorio. Si faltan, también se pueden cargar desde la interfaz:
 
 - data/MALLA_VARIABLES.gpkg
 - data/S_PM25_PM2_5_RED_05.csv
