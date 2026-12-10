@@ -1,0 +1,6 @@
+data/
+*.gpkg
+S_PM25_*.csv
+.venv/
+__pycache__/
+.streamlit/secrets.toml
